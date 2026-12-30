@@ -1,0 +1,36 @@
+name: Test and build
+on:
+  push:
+  pull_request:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.12", "3.14"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --extra quality
+      - run: uv run --no-sync ruff check src benchmarks
+      - run: uv run --no-sync python benchmarks/evaluate.py --check
+      - run: uv build
+      - name: Smoke test isolated wheel install
+        shell: bash
+        run: |
+          uv tool install dist/*.whl
+          "$(uv tool dir --bin)/vestigare" --version
+          "$(uv tool dir --bin)/vestigare" capabilities --json
+          uv venv .test-install
+          uv pip install --python .test-install dist/*.whl
+          uv run --no-project --python .test-install python -m vestigare paper providers
+      - name: Check pipx
+        if: runner.os == 'Linux'
+        run: uvx pipx run --spec "$(echo dist/*.whl)" vestigare --version
