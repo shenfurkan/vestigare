@@ -1,0 +1,100 @@
+{"query": "What did Planck infer about cosmological parameters in 2015?", "rows": [], "error": null, "ms": 1246}
+{"query": "Which pre-2014 microwave background constraints came from Planck?", "rows": [], "error": null, "ms": 1412}
+{"query": "What are the final Planck estimates of cosmological parameters?", "rows": [["10.1088/1475-7516/2014/03/019", "1304.3506v3", "CMB Aberration and Doppler Effects as a Source of Hemispherical Asymmetries", 2013]], "error": null, "ms": 1346}
+{"query": "Which observations established gravitational radiation from coalescing black holes?", "rows": [["10.1103/PhysRevD.65.124012", "astro-ph/0202469v1", "Modeling gravitational radiation from coalescing binary black holes", 2002], ["10.3847/1538-4357/ac8165", "2207.06714v1", "A Comprehensive Analysis of the Gravitational Wave Events with the Hilbert-Huang Transform: From Compact Binary Coalescence to Supernova", 2022], [null, "2601.23019v2", "Toward claiming a detection of gravitational memory", 2026]], "error": null, "ms": 1322}
+{"query": "How was the central shadow in M87 imaged?", "rows": [], "error": null, "ms": 1219}
+{"query": "Which fifteen year pulsar data support a background of gravitational waves?", "rows": [], "error": null, "ms": 1326}
+{"query": "How do simulated dark matter haloes change density with radius?", "rows": [["10.1093/mnras/stv1363", "1502.00391v2", "The accretion history of dark matter halos III: A physical model for the concentration-mass relation", 2015], [null, "2407.05899v2", "The accreted stellar haloes of Milky Way-mass galaxies as a probe of the nature of the dark matter", 2024], ["10.1093/mnras/sty900", "1712.01947v2", "How do stars affect $ψ$DM halos?", 2017]], "error": null, "ms": 1410}
+{"query": "Which physical models were proposed for extragalactic millisecond radio flashes in 2014?", "rows": [], "error": null, "ms": 1280}
+{"query": "How were fundamental parameters inferred from the first WMAP observations?", "rows": [], "error": null, "ms": 1247}
+{"query": "How were infrared models for minor planets tested against other measurements?", "rows": [], "error": null, "ms": 1442}
+{"query": "How can astronomical Gaussian processes scale to long time series?", "rows": [], "error": null, "ms": 1741}
+{"query": "What optimizer combines moving averages of gradients and their squares?", "rows": [], "error": null, "ms": 1403}
+{"query": "How is trajectory length chosen automatically in Hamiltonian Monte Carlo?", "rows": [], "error": null, "ms": 1288}
+{"query": "Which Newton modifications speed up spin control optimization?", "rows": [], "error": null, "ms": 1472}
+{"query": "How do variational autoencoders train with random latent variables?", "rows": [], "error": null, "ms": 1625}
+{"query": "How can learning to undo successive noise steps generate images?", "rows": [], "error": null, "ms": 1208}
+{"query": "Which training method normalizes activations across mini batches?", "rows": [], "error": null, "ms": 1623}
+{"query": "Can random edge removal improve deep graph networks?", "rows": [], "error": null, "ms": 1436}
+{"query": "What is the smooth neural activation based on a Gaussian cumulative distribution?", "rows": [[null, "1612.08392v1", "Multi-Region Neural Representation: A novel model for decoding visual stimuli in human brains", 2016]], "error": null, "ms": 2685}
+{"query": "How can recurrent models use dropout while preserving memory?", "rows": [], "error": null, "ms": 3615}
+{"query": "What early distance indicators suggested a positive cosmological constant?", "rows": [], "error": null, "ms": 2645}
+{"query": "How did early dynamical dark energy models address the small cosmological constant?", "rows": [], "error": null, "ms": 1280}
+{"query": "How are luminosity distance and angular diameter distance related in expanding space?", "rows": [[null, "2209.01359v1", "Gravitational wave source clustering in the luminosity distance space with the presence of peculiar velocity and lensing errors", 2022], ["10.1103/PhysRevD.103.103513", "2011.02718v2", "Machine learning forecasts of the cosmic distance duality relation with strongly lensed gravitational wave events", 2020], ["10.1016/j.dark.2021.100824", "2010.04155v2", "Strongly lensed supernovae as a self-sufficient probe of the distance duality relation", 2020], [null, "2604.02433v1", "Cosmology-Independent Constraints on the Etherington Relation and SNeIa Absolute Magnitude Evolution from DESI-DR2", 2026], [null, "2610.16496v2", "Sensitivity of calibration-free DESI DR2 BAO--supernova constraints to a distance-duality tilt", 2026], [null, "2506.22599v1", "Implications for dark energy of cosmic transparency in light of DESI data", 2025], ["10.1140/epjc/s10052-016-4016-x", "1512.07703v4", "Constraining dark energy with Hubble parameter measurements: an analysis including future redshift-drift observations", 2015]], "error": null, "ms": 1885}
+{"query": "What did early CDM models predict about damped hydrogen absorbers?", "rows": [], "error": null, "ms": 1704}
+{"query": "Which earlier work studied stellar heterogeneity as a source of false transit signals?", "rows": [], "error": null, "ms": 3012}
+{"query": "What early UVES spectra measured chemical abundances in Sagittarius dwarf stars?", "rows": [], "error": null, "ms": 2821}
+{"query": "How did early word vector methods reduce the cost of training distributed representations?", "rows": [], "error": null, "ms": 2246}
+{"query": "Which original regularization study described preventing feature detector coadaptation?", "rows": [], "error": null, "ms": 1296}
+{"query": "How did soft alignment enter early sequence translation?", "rows": [], "error": null, "ms": 1584}
+{"query": "What preceded Planck as a satellite probe of cosmic microwave background parameters?", "rows": [], "error": null, "ms": 1321}
+{"query": "Which study measured the metastable barium ion lifetime and decay branches?", "rows": [], "error": null, "ms": 2186}
+{"query": "How was annual variation of radioactive cesium decay tested?", "rows": [], "error": null, "ms": 1497}
+{"query": "How do carbon and nitrogen differ in cluster and field early type galaxies?", "rows": [], "error": null, "ms": 6253}
+{"query": "How does motor concentration alter the mechanics of active gels across scales?", "rows": [], "error": null, "ms": 1555}
+{"query": "Which paper studies matter wave diffraction in free fall?", "rows": [], "error": null, "ms": 1253}
+{"query": "Where is an introductory treatment of linear poroelasticity?", "rows": [], "error": null, "ms": 1242}
+{"query": "What is the role of exchanging two photons in deuteron scattering?", "rows": [], "error": null, "ms": 1291}
+{"query": "Can scale invariance generate critical gravity in four dimensions?", "rows": [], "error": null, "ms": 1506}
+{"query": "What causes fractal features in the shadows of paired black holes?", "rows": [], "error": null, "ms": 1355}
+{"query": "What happens to light rays in a universe with clumpy matter?", "rows": [], "error": null, "ms": 2041}
+{"query": "What was the original publication for the Astropy Python package?", "rows": [], "error": null, "ms": 1305}
+{"query": "How was Astropy 2.0 organized as an inclusive science project?", "rows": [], "error": null, "ms": 1326}
+{"query": "What strategies helped sustain Astropy as a community project?", "rows": [], "error": null, "ms": 1393}
+{"query": "What publication describes the NumPy approach to array programming?", "rows": [], "error": null, "ms": 6943}
+{"query": "Which library supplies parton distribution functions for precision LHC calculations?", "rows": [], "error": null, "ms": 2667}
+{"query": "What survey properties distinguish Gaia DR2?", "rows": [], "error": null, "ms": 1584}
+{"query": "Which sources and survey properties were in early Gaia DR3?", "rows": [], "error": null, "ms": 1240}
+{"query": "How were Event Horizon Telescope observations of M87 calibrated?", "rows": [[null, "2511.17706v1", "Hierarchical Interferometric Bayesian Imaging", 2025]], "error": null, "ms": 1292}
+{"query": "How did Herschel ATLAS select strong gravitational lens candidates?", "rows": [], "error": null, "ms": 1978}
+{"query": "Which public echocardiography dataset supports training image segmentation models?", "rows": [[null, "2611.27517v2", "EchoAlign: Echocardiography foundation model with multilevel report alignment", 2026], [null, "2309.13539v5", "MediViSTA: Medical Video Segmentation via Temporal Fusion SAM Adaptation for Echocardiography", 2023]], "error": null, "ms": 1477}
+{"query": "What local measurements sharpened the Hubble tension in 2021?", "rows": [], "error": null, "ms": 1205}
+{"query": "Which microwave background study provides an independent expansion rate for comparison with the distance ladder?", "rows": [], "error": null, "ms": 1331}
+{"query": "What was the original claim of degree scale B mode detection from BICEP2?", "rows": [], "error": null, "ms": 1666}
+{"query": "Which first DESI cosmological constraints raised questions about dark energy evolution?", "rows": [], "error": null, "ms": 1567}
+{"query": "How did DESI revisit dark energy constraints in its second data release?", "rows": [], "error": null, "ms": 1339}
+{"query": "What did DESI measure using hydrogen absorption rather than galaxy clustering in 2024?", "rows": [], "error": null, "ms": 1205}
+{"query": "What acoustic distances did the DESI galaxy and quasar tracers provide in 2024?", "rows": [], "error": null, "ms": 1495}
+{"query": "How reliable are morphological selections of galaxy samples by colour?", "rows": [["10.1051/0004-6361/201425174", "1502.05627v1", "MegaMorph: classifying galaxy morphology using multi-wavelength Sérsic profile fits", 2015]], "error": null, "ms": 1706}
+{"query": "Can stellar photospheres bias inferred exoplanet densities?", "rows": [], "error": null, "ms": 1271}
+{"query": "What transit timing study distinguished orbital decay from precession in WASP-12b?", "rows": [], "error": null, "ms": 6609}
+{"query": "Which encoder decoder architecture was designed for biomedical segmentation?", "rows": [], "error": null, "ms": 1438}
+{"query": "How did attention replace recurrence in machine translation?", "rows": [], "error": null, "ms": 1558}
+{"query": "Which representation learning method uses bidirectional masked language prediction?", "rows": [[null, "1912.05625v4", "Pre-Training of Deep Bidirectional Protein Sequence Representations with Structural Information", 2019], [null, "2210.13432v2", "Towards Better Few-Shot and Finetuning Performance with Forgetful Causal Language Models", 2022], ["10.1109/TMC.2025.3640420", "2412.06861v4", "CSI-BERT2: A BERT-inspired Framework for Efficient CSI Prediction and Classification in Wireless Communication and Sensing", 2024]], "error": null, "ms": 1627}
+{"query": "How can a large language model learn from a few prompt examples?", "rows": [[null, "2204.02329v4", "Can language models learn from explanations in context?", 2022], [null, "2303.17557v1", "Recognition, recall, and retention of few-shot memories in large language models", 2023], [null, "2212.01692v4", "Can In-context Learners Learn a Reasoning Concept from Demonstrations?", 2022], [null, "2307.16039v2", "Okapi: Instruction-tuned Large Language Models in Multiple Languages with Reinforcement Learning from Human Feedback", 2023], [null, "2306.01311v1", "MetaVL: Transferring In-Context Learning Ability From Language Models to Vision-Language Models", 2023], [null, "2509.23099v1", "How to Make Large Language Models Generate 100% Valid Molecules?", 2025], [null, "2007.09604v1", "Meta-learning for Few-shot Natural Language Processing: A Survey", 2020], [null, "2210.06710v2", "Large Language Models are few(1)-shot Table Reasoners", 2022], [null, "2509.12168v1", "RAGs to Riches: RAG-like Few-shot Learning for Large Language Model Role-playing", 2025], [null, "2204.13509v2", "On the Effect of Pretraining Corpora on In-context Learning by a Large-scale Language Model", 2022], [null, "2009.08445v2", "Self-Supervised Meta-Learning for Few-Shot Natural Language Classification Tasks", 2020], [null, "2509.14252v2", "LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures", 2025], [null, "2306.16793v1", "Benchmarking Large Language Model Capabilities for Conditional Generation", 2023], ["10.2139/ssrn.5577090", "2512.07583v2", "Complementary Learning Approach for Text Classification using Large Language Models", 2025], [null, "2510.15804v1", "Emergence of Linear Truth Encodings in Language Models", 2025], [null, "2301.13294v3", "Adaptive Machine Translation with Large Language Models", 2023], [null, "2404.08846v2", "Experimental Design for Active Transductive Inference in Large Language Models", 2024], [null, "2305.02363v2", "Entity Tracking in Language Models", 2023], [null, "2310.03051v1", "How FaR Are Large Language Models From Agents with Theory-of-Mind?", 2023], [null, "2502.05892v1", "A Distributional Perspective on Word Learning in Neural Language Models", 2025]], "error": null, "ms": 2825}
+{"query": "What image patch size was used to train a vision transformer at scale?", "rows": [], "error": null, "ms": 1485}
+{"query": "What architecture made it possible to train very deep residual networks?", "rows": [], "error": null, "ms": 1888}
+{"query": "What is the original adversarial training framework for generative models?", "rows": [], "error": "URLError", "ms": 11134}
+{"query": "How can GPU computations accelerate storage systems?", "rows": [[null, "2208.11035v3", "Not All GPUs Are Created Equal: Characterizing Variability in Large-Scale, Accelerator-Rich Systems", 2022], [null, "2508.05029v1", "Theseus: A Distributed and Scalable GPU-Accelerated Query Processing Platform Optimized for Efficient Data Movement", 2025], ["10.1016/j.parco.2019.102544", "1812.07977v2", "Targeting GPUs with OpenMP Directives on Summit: A Simple and Effective Fortran Experience", 2018], [null, "2605.16184v1", "Runtime-Orchestrated Second-Order Optimization for Scalable LLM Training", 2026], [null, "1901.06535v1", "RDCSim: a GPU-Accelerated, Interactive Simulator for Reaction--Diffusion Chemistry", 2019], ["10.1109/SCW63240.2024.00233", "2412.07290v1", "CEEMS: A Resource Manager Agnostic Energy and Emissions Monitoring Stack", 2024]], "error": null, "ms": 1278}
+{"query": "What is known about complex dependencies in large software systems?", "rows": [["10.1145/3744916.3787796", "2512.23385v2", "Securing the AI Supply Chain: What Can We Learn From Developer-Reported Security Issues and Solutions of AI Projects?", 2025]], "error": null, "ms": 1747}
+{"query": "Which overview compares sharing strategies for tasks in neural networks?", "rows": [], "error": null, "ms": 1521}
+{"query": "How large is the negative period derivative for WASP-12 b?", "rows": [], "error": null, "ms": 1348}
+{"query": "What orbital parameters were reported for WASP-12b in 2010?", "rows": [], "error": null, "ms": 1498}
+{"query": "Which inferred tidal quality factor is associated with the WASP-12 system?", "rows": [], "error": null, "ms": 1616}
+{"query": "Which thermal phase curves challenged predictions for WASP-12b?", "rows": [], "error": null, "ms": 1363}
+{"query": "Which early study revised the masses of the TRAPPIST-1 planets?", "rows": [], "error": null, "ms": 1573}
+{"query": "How were the radii and densities of the seven TRAPPIST planets refined?", "rows": [], "error": null, "ms": 2183}
+{"query": "How massive could undetected long period planets around TRAPPIST-1 be?", "rows": [], "error": null, "ms": 2346}
+{"query": "What limits on stellar companions around TRAPPIST-1 came from high resolution imaging?", "rows": [], "error": null, "ms": 1357}
+{"query": "Which 2012 observations probed the upper atmosphere of WASP-12b?", "rows": [], "error": null, "ms": 1348}
+{"query": "How do unocculted spots affect combined JWST spectra?", "rows": [], "error": null, "ms": 1209}
+{"query": "Who reported seven temperate worlds around TRAPPIST-1?", "rows": [], "error": null, "ms": 1260}
+{"query": "What physical mechanisms were considered for the unusual behaviour of WASP-12b?", "rows": [], "error": null, "ms": 1399}
+{"query": "What is known about the dayside of WASP-12b?", "rows": [], "error": null, "ms": 1520}
+{"query": "Can migration explain the distribution of planet masses in TRAPPIST-1?", "rows": [["10.1051/0004-6361/202142354", "2201.08840v1", "Rapid-then-slow migration reproduces mass distribution of TRAPPIST-1 system", 2022], ["10.1051/0004-6361/202039885", "2101.08172v1", "Characterisation of the hydrospheres of TRAPPIST-1 planets", 2021], ["10.3847/1538-4357/ac558c", "2202.06585v2", "Orbital Evolution of Close-in Super-Earths Driven by Atmospheric Escape", 2022]], "error": null, "ms": 1499}
+{"query": "How much extreme ultraviolet radiation reaches planets around TRAPPIST-1?", "rows": [], "error": null, "ms": 1380}
+{"query": "How do tides interact with atmospheric escape in the TRAPPIST system?", "rows": [], "error": null, "ms": 1173}
+{"query": "What spectroscopy of Mars was anticipated with Webb?", "rows": [], "error": null, "ms": 1238}
+{"query": "How did the Webb transit spectrum constrain where WASP-39b formed?", "rows": [], "error": null, "ms": 1297}
+{"query": "What near infrared spectra were obtained for 51 Eridani b with Webb?", "rows": [], "error": null, "ms": 1309}
+{"query": "What diagnostic tests can be used for JWST NIRISS observations of planets?", "rows": [], "error": null, "ms": 1300}
+{"query": "What late 2026 preprint used NIRSpec to trace metal poor brown dwarf motions?", "rows": [], "error": null, "ms": 1243}
+{"query": "What does the second DESI Lyman alpha forest analysis measure?", "rows": [], "error": null, "ms": 4500}
+{"query": "How do QCD sum rule couplings affect neutron star structure in a 2025 study?", "rows": [], "error": null, "ms": 1362}
+{"query": "Which 2025 reasoning model was trained with reinforcement learning?", "rows": [[null, "2507.20534v2", "Kimi K2: Open Agentic Intelligence", 2025]], "error": null, "ms": 1351}
+{"query": "What cosmological parameter constraints came from the 2025 DESI analysis?", "rows": [], "error": null, "ms": 1301}
+{"query": "Which ensemble MCMC sampler is known as emcee?", "rows": [], "error": null, "ms": 1588}
+{"query": "Which batman software package computes exoplanet transits in Python?", "rows": [], "error": null, "ms": 1248}
+{"query": "How was batman adapted to X ray transit modelling?", "rows": [], "error": null, "ms": 1237}
+{"query": "How does REBOUND handle fragment composition after collisions?", "rows": [], "error": null, "ms": 1449}
+{"query": "What framework is called VIRA in atmospheric retrieval studies?", "rows": [], "error": null, "ms": 1408}
